@@ -1,0 +1,37 @@
+# Dependencies
+/node_modules
+
+# Build output
+/dist
+/out-tsc
+/tmp
+
+# IDE
+/.idea
+/.vscode
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+*.sublime-workspace
+
+# Misc
+/.angular/cache
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+.DS_Store
+Thumbs.db
+
+# Firebase
+.firebase/
+*.log
+
+# Environment files with secrets
+/src/environments/environment.local.ts
